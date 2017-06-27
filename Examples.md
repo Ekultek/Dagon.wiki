@@ -69,5 +69,4 @@ Dagon provides a way to show you the available algorithms that have been impleme
 You can also display the algorithms in the process of being created:
 ![avail_algs_all](https://user-images.githubusercontent.com/14183473/27556535-9b4bab4a-5a7b-11e7-97d3-1d397344f7cf.PNG)
 
-
-TODO:/ Finish this thingy
+That's about all that Dagon is capable of as of now, for a full extensive break down on the flags and what they are capable of doing, please see the flags page [here]()
