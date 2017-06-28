@@ -38,7 +38,7 @@ These arguments are used to manipulate the way the hash is formed, they range fr
  - **`--use-chars`** used in conjunction with the **`-R`** flag this will use only characters for the randomly generated salt. Example: **`python dagon.py -c 098f6bcd4621d373cade4e832627b4f6 --bruteforce -R --use-chars`**
  - **`--use-int`** also used in conjunction with the **`-R`** flag this will use only integers for the randomly generated salt. Example: **`python dagon.py -c 098f6bcd4621d373cade4e832627b4f6 --bruteforce -R --use-int`**
  - You can also use the **`--use-chars`** and **`--use-int`** flags in with one another to create a random salt of numbers and characters, example: **`python dagon.py -c 098f6bcd4621d373cade4e832627b4f6 --bruteforce -R --use-chars --use-int`**
- - **`--salt-size <LENGTH>`** used in conjunction with the **`-R`** flag this will change the size of the salt to a specified length, example: **`python dagon.py -c 098f6bcd4621d373cade4e832627b4f6 --bruteforce -R --salt-size 12`**
+ - **`--salt-size <LENGTH>`** used in conjunction with any flag that generates salt flag this will change the size of the salt to a specified length, example: **`python dagon.py -c 098f6bcd4621d373cade4e832627b4f6 --bruteforce -R --salt-size 12`**
 
 ### Misc manipulation arguments
  - **`--posx <POSITION>`** this flag will allow you to specify the position of the hash you want to return, it will only take effect on half algorithm functions, such as half MD5. The available positions are **front, mid, back` if no **`--posx`** flag is given Dagon will randomly select a position to return,  example: **`python dagon.py -c 098f6bcd4621d373cade4e832627b4f6 --bruteforce --posx="front"`**
